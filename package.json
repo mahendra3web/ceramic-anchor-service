@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@ceramicnetwork/common": "^1.2.0-rc.1",
-    "@ceramicnetwork/http-client": "^1.1.0-rc.0",
+    "@ceramicnetwork/http-client": "^6.4.0",
     "@ceramicnetwork/logger": "^1.0.2-rc.0",
     "@ceramicnetwork/streamid": "^1.1.0-rc.0",
     "@overnightjs/core": "^1.7.5",
