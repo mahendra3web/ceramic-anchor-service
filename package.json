@@ -51,7 +51,7 @@
     "multiformats": "^3.0.3",
     "multihashes": "^3.0.1",
     "os-utils": "^0.0.14",
-    "pg": "^8.5.1",
+    "pg": "^8.20.0",
     "reflect-metadata": "^0.1.10",
     "sqlite3": "^5.0.0",
     "tsyringe": "^4.4.0",
